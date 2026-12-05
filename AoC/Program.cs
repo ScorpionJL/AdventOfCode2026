@@ -1,6 +1,6 @@
 ﻿using AoC;
 
-List<Action<bool>> puzzles =
+List<PuzzleAction> puzzles =
 [
     SolveDay1,
     SolveDay2,
@@ -13,7 +13,7 @@ if (day < 1 || day > puzzles.Count)
     return;
 }
 
-puzzles[day - 1](true);
+puzzles[day - 1]();
 
 
 static void SolveDay1(bool sample = false)
@@ -35,3 +35,5 @@ static void SolveDay2(bool sample = false)
     Part 2:  {part2}
     """);
 }
+
+delegate void PuzzleAction(bool sample = false);
